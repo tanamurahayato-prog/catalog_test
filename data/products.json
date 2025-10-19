@@ -1,0 +1,351 @@
+[
+  {
+    "id": "cinema",
+    "title_ja": "映画館イベントチラシ配布",
+    "title_en": "Cinema Flyer",
+    "desc": "館内の映画館にて入場の際に全ての映画鑑賞のお客様にアプローチ！\n全国どこの映画館でも対応可能！\n新店オープンの告知にも有効的！\n※別途映像での告知も可能です、詳細はお問い合わせください",
+    "priceFrom": 50000,
+    "days": "一式",
+    "image": "assets/cinema.webp",
+    "tags": [
+      "全年齢層"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "deco",
+    "title_ja": "お名前プレートデコるんセット",
+    "title_en": "Name Plate",
+    "desc": "作成を家族全員が楽しむことができる！\n参加＝着座からスタート\nU-18や家族連れの獲得増！\n机と椅子で実施できます！",
+    "priceFrom": 65000,
+    "days": "一式",
+    "image": "assets/deco.webp",
+    "tags": [
+      "お子様向け",
+      "体験型"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "block",
+    "title_ja": "けしブロイベント",
+    "title_en": "Block Eraser",
+    "desc": "ブロック型の消しゴムをつかったドット絵作成のイベントです。\nモールのブリッジからセンターコートまで場所を選ばずに集客につながります。",
+    "priceFrom": 62500,
+    "days": "一式",
+    "image": "assets/block.webp",
+    "tags": [
+      "お子様向け",
+      "体験型"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "ramen",
+    "title_ja": "らあめん花月嵐ラーメンイベントキット",
+    "title_en": "Ramen Event",
+    "desc": "知名度抜群全国チェーンコラボラーメンイベント\n全国約200店舗、海外にも進出している「らあめん花月嵐」が創業30周年を記念して開発した干し中華めん\n客層を問わない集客が魅力！",
+    "priceFrom": 60000,
+    "days": "週",
+    "image": "assets/ramen.webp",
+    "tags": [
+      "全年齢層",
+      "食品",
+      "抽選会",
+      "コラボ"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "ramen_2",
+    "title_ja": "えべちゅんラーメンイベント",
+    "title_en": "Ebechun Ramen",
+    "desc": "江別市のご当地ゆるキャラえべチュンとのコラボラーメンイベント\nえべチュンが可愛すぎてお客様の\n集客効果は抜群で世代問わない\n集客が魅力！",
+    "priceFrom": 60000,
+    "days": "週",
+    "image": "assets/ramen_2.webp",
+    "tags": [
+      "全年齢層",
+      "食品",
+      "抽選会",
+      "コラボ"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "curry",
+    "title_ja": "ゴーゴーカレーイベントキット",
+    "title_en": "GoGoCurry",
+    "desc": "全国で大人気！金沢発ゴリラのマークが目印のゴーゴーカレーとのコラボイベント\n抜群の知名度で集客効果は抜群\n場所を問わない集客が魅力！",
+    "priceFrom": 60000,
+    "days": "週",
+    "image": "assets/curry.webp",
+    "tags": [
+      "全年齢層",
+      "食品",
+      "抽選会",
+      "コラボ"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "genghiskhan",
+    "title_ja": "ジンギスカンイベント",
+    "title_en": "Genghis Khan",
+    "desc": "ジンギスカンのジンくんとの夢のコラボイベント。\nジンギスカンの物珍しさと、ジンくんのキャラクターで集客力アップ間違いなし",
+    "priceFrom": 60000,
+    "days": "週",
+    "image": "assets/genghiskhan.webp",
+    "tags": [
+      "全年齢層",
+      "食品",
+      "抽選会",
+      "コラボ"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "dagashi",
+    "title_ja": "駄菓子屋イベント",
+    "title_en": "Dagashi Event",
+    "desc": "仮設の駄菓子屋がブースに登場。\n抽選でお菓子が選びたい放題で子供たちは大喜び。モールなどで活用すれば勝手にお客様が集まってきます。",
+    "priceFrom": 60000,
+    "days": "一式",
+    "image": "assets/dagashi.webp",
+    "tags": [
+      "お子様向け",
+      "食品",
+      "抽選会",
+      "屋台"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "wataame",
+    "title_ja": "レインボーコットンキャンディ屋台",
+    "title_en": "Rainbow Cotton",
+    "desc": "”夢”と”かわいい”が詰まったフォトジェニックな商品！老若男女問わず集客効果抜群！作成したわたあめの配布によりノベルティ\n費用削減で費用対効果の面でもおすすめ！",
+    "priceFrom": 85000,
+    "days": 1,
+    "image": "assets/wataame.webp",
+    "tags": [
+      "全年齢層",
+      "写真映え",
+      "食品"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "flower",
+    "title_ja": "季節のお花イベント",
+    "title_en": "Seasonal Flower",
+    "desc": "花が新たな人を引き寄せる！\n小型スーパーや年配層のお客様の足止めに有効！お花を陳列し店頭やブースに新たな雰囲気を創出！お花をプレゼントする事で接点数倍増！",
+    "priceFrom": 120000,
+    "days": 2,
+    "image": "assets/flower.webp",
+    "tags": [
+      "全年齢層",
+      "写真映え"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "balloon",
+    "title_ja": "バルーン師パフォーマンス",
+    "title_en": "Balloon Artist",
+    "desc": "バルーンのプロを招いてのパフォーマンスイベント\n子供たちが見たこともないバルーンアートを求めて長蛇の列ができます\nイベントブースは常に満員御礼\nお客様もスタッフも大満足は間違いなし",
+    "priceFrom": 50000,
+    "days": 1,
+    "image": "assets/balloon.webp",
+    "tags": [
+      "お子様向け"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "demonstrator",
+    "title_ja": "実演販売士",
+    "title_en": "Demonstrator",
+    "desc": "言わずと知れた販売のプロ、おすすめ商品がバカ売れすること間違いなし\n販売力もさることながらお笑い芸人張りのトーク力で満足度NO1のイベント！",
+    "priceFrom": 50000,
+    "days": 1,
+    "image": "assets/demonstrator.webp",
+    "tags": [
+      "全年齢層"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "disney",
+    "title_ja": "ディズニーヨーヨー釣り",
+    "title_en": "Disney yo-yo-",
+    "desc": "一世を風靡したディズニーグッズがカムバック！\n夏に向けてヨーヨー釣りセットとしてファミリー層\nの集客に効果を発揮する事間違いなし\n業界最安値でご提供！",
+    "priceFrom": 60000,
+    "days": "週",
+    "image": "assets/disney.webp",
+    "tags": [
+      "お子様向け"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "bigballoon",
+    "title_ja": "ビッグ遊具バルーン",
+    "title_en": "Big Balloon",
+    "desc": "大型イベントのメインアイキャッチと集客ツールはこれで決まり！\n単品でも子供たちの集客力は抜群ですが\nバルーン師との親和性が高いイベントキット！",
+    "priceFrom": 10000,
+    "days": "週",
+    "image": "assets/bigballoon.webp",
+    "tags": [
+      "お子様向け",
+      "体験型"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "shoot",
+    "title_ja": "射的屋台",
+    "title_en": "Shooting Game",
+    "desc": "射的キットと屋台を組み合わせてより会場の雰囲気を縁日感を演出可能に！\nまたWパック限定でのお得な割引が入ります(通常40,000円→30,000円)",
+    "priceFrom": 40000,
+    "days": "週",
+    "image": "assets/shoot.webp",
+    "tags": [
+      "お子様向け",
+      "屋台"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "fair",
+    "title_ja": "スーパーボールすくい＆ヨーヨー釣り縁日",
+    "title_en": "Super Fair",
+    "desc": "お祭りといえばこれ！\n2大巨頭を贅沢にダブルパック！\n空間を大きく使ってイベント感の演出\nWパック限定でのお得な割引が入ります\n→通常40,000円が30,000円に",
+    "priceFrom": 40000,
+    "days": "週",
+    "image": "assets/fair.webp",
+    "tags": [
+      "お子様向け"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "clap",
+    "title_ja": "ビッグクラッピー",
+    "title_en": "Big Clappy",
+    "desc": "電源入れたら5秒で自動集客\n使い方は至ってシンプルで背部のボタンで\n集客パターンを選ぶだけ！\n人感センサーでお客様を認識して元気に拍手と発声で呼び込み！",
+    "priceFrom": 30000,
+    "days": "週",
+    "image": "assets/clap.webp",
+    "tags": [
+      "自動装置"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "air",
+    "title_ja": "エアー抽選機",
+    "title_en": "Air Raffle",
+    "desc": "イベント感の演出では不動のマシーン！\nコンセントを差し込むと10秒程でセッティング\n完了し、お手軽さも抜群！\nくじ以外にもピンポン玉やキャラクターバルーン\nのつかみ取り仕様にしてバリエーションも豊富",
+    "priceFrom": 30000,
+    "days": "週",
+    "image": "assets/air.webp",
+    "tags": [
+      "自動装置"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "gacha",
+    "title_ja": "ドーム型ガチャマシン",
+    "title_en": "Dome Capsule",
+    "desc": "お子様連れの家族層に効果バツグン！\nかわいいピンク色のボディとくるくる回りながら\n落ちてくるカプセルがお子様の好奇心を\n惹きつけ、連鎖して親御様もしっかりキャッチ、\nヒアリングへと繋がります。",
+    "priceFrom": 30000,
+    "days": "週",
+    "image": "assets/gacha.webp",
+    "tags": [
+      "お子様向け"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "ufo",
+    "title_ja": "UFOキャッチャー",
+    "title_en": "UFO Catcher",
+    "desc": "ファミリー層に相性◎\n30センチ四方の小型で設置場所を選ばず\n幅広い施設で活用可能\n本体設定でアーム強弱を調整できるので\n回転効率or滞留時間の重視の切替可能！",
+    "priceFrom": 30000,
+    "days": "週",
+    "image": "assets/ufo.webp",
+    "tags": [
+      "全年齢層"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "garapon",
+    "title_ja": "ミニガラポン",
+    "title_en": "Garapon",
+    "desc": "催事施設、お客様層、スペース、環境を選ばすどこでも使用可能な汎用性の高いイベントツール\n遠隔で抽選券を配布できると集客効果倍増！",
+    "priceFrom": 10000,
+    "days": "週",
+    "image": "assets/garapon.webp",
+    "tags": [
+      "お手軽"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "box",
+    "title_ja": "抽選BOX",
+    "title_en": "Raffle Box",
+    "desc": "しっかりした材質のボックスなので耐久性も\n高くロングスパンのイベントにも大活躍！\n三角くじ以外にもピンポン玉やカラーボールを\n投入しての活用パターンも有効！",
+    "priceFrom": 10000,
+    "days": "週",
+    "image": "assets/box.webp",
+    "tags": [
+      "お手軽"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "bingo",
+    "title_ja": "セルフビンゴ",
+    "title_en": "Bingo",
+    "desc": "お客様の滞留とヒアリングまでの関係値作りに有効なアイテム、先にビンゴカードの\n四隅に穴をあけてお渡しするとお客様の好感度を上げての訴求が有効！",
+    "priceFrom": 10000,
+    "days": "週",
+    "image": "assets/bingo.webp",
+    "tags": [
+      "全年齢層",
+      "お手軽"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "scratch",
+    "title_ja": "スクラッチ",
+    "title_en": "Scratch",
+    "desc": "お客様にコインで削って結果を見るまでの\nワクワク感を提供！\n通常の三角くじよりも見た目の期待値が高く\nキャッチ母数を高めることに特化したアイテム！",
+    "priceFrom": 10000,
+    "days": "週",
+    "image": "assets/scratch.webp",
+    "tags": [
+      "全年齢層",
+      "お手軽"
+    ],
+    "popular": 1
+  },
+  {
+    "id": "film",
+    "title_ja": "ガラスフィルム・コーティング",
+    "title_en": "Glass Film&Coating",
+    "desc": "スムーズな着座誘導に有効なツール\n自然にお客様のスマホを出して頂けるので\nヒアリングと訴求を切り出しやすく商談時間も\nこちらのコントロール可能！\n不慣れなスタッフ様にもおすすめ！",
+    "priceFrom": 10000,
+    "days": "週",
+    "image": "assets/film.webp",
+    "tags": [
+      "全年齢層"
+    ],
+    "popular": 1
+  }
+]

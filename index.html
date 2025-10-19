@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AHV | イベント商材カタログ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand"><img src="assets/logo.png" alt="At Human Vision" width="80" /></a>
+      <nav class="nav" aria-label="主要ナビゲーション">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="navMenu" aria-label="メニューを開閉">☰</button>
+        <ul id="navMenu" class="nav__menu">
+          <li><a href="#products">商品一覧</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero__inner">
+      <div>
+        <h1 class="hero__title"><span class="accent">体験</span>は最強の集客の武器になる。</h1>
+        <p class="hero__subtitle">ここにしかない成功の武器で最高のイベント体験を。</p>
+        <div class="hero__cta">
+          <a class="btn" href="#products">商品を見る</a>
+          <a class="btn btn--ghost" href="#contact">無料相談</a>
+        </div>
+      </div>
+      <div class="hero__visual"><div class="bubble"><img src="assets/hero.jpg" alt=""></div></div>
+    </div>
+  </section>
+
+  <section id="products" class="section">
+    <div class="container">
+      <header class="section__head">
+        <h2 class="section__title">商品一覧</h2>
+        <div class="filters">
+          <input type="search" id="q" placeholder="キーワード検索（例: クレーン / 子連れ）" aria-label="商品検索" />
+          <select id="tagSelect" aria-label="タグ絞り込み"><option value="">すべてのタグ</option></select>
+          <select id="sortSelect" aria-label="並び替え">
+            <option value="manual" selected>手動順（管理画面の並び）</option>
+            <option value="popular">人気順</option>
+            <option value="priceAsc">価格の安い順</option>
+            <option value="priceDesc">価格の高い順</option>
+            <option value="nameAsc">名前順</option>
+          </select>
+        </div>
+      </header>
+      <div id="productsGrid" class="grid grid--cards"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="section section--alt">
+    <div class="container">
+      <header class="section__head"><h2 class="section__title">お問い合わせ</h2><p class="section__lead">気になる商品があればお気軽にご相談ください。</p></header>
+      <form class="form" id="contactForm" novalidate>
+        <div class="form-grid">
+          <label><span>お名前</span><input type="text" required></label>
+          <label><span>メール</span><input type="email" required></label>
+          <label class="full"><span>内容</span><textarea rows="5" required></textarea></label>
+        </div>
+        <div class="controls"><button class="btn">送信</button></div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer"><div class="container"><p class="copy">© <span id="year"></span> At Human Vision</p></div></footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
